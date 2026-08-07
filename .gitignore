@@ -1,0 +1,38 @@
+﻿# Obsidian runtime / machine-specific files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/graph.json
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets/
+private/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Generated archives / junk
+99_GENERATED/RelationshipEngine/Archive/
+
+# Obsidian local configuration
+.obsidian/
