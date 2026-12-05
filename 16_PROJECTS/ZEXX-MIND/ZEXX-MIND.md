@@ -1,4 +1,4 @@
-﻿---
+---
 type: project
 system: ZEXX-MIND
 status: active
@@ -15,7 +15,7 @@ Build a massive interconnected digital knowledge library.
 [[MASTER MOC]]
 [[Knowledge Graph]]
 [[Library]]
-[[Concepts]]
+[[Concept Index|Concepts]]
 [[Books]]
 [[Research]]
 [[Projects]]
@@ -33,8 +33,8 @@ Build a massive interconnected digital knowledge library.
 
 ## Scale
 
-[[1000 Notes]]
-[[10000 Notes]]
-[[100000 Notes]]
-[[1000000 Notes]]
-[[Millions of Links]]
+- 1000 Notes
+- 10000 Notes
+- 100000 Notes
+- 1000000 Notes
+- Millions of Links

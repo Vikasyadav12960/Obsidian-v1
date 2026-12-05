@@ -1,4 +1,4 @@
-﻿---
+---
 type: project
 status: active
 ---
@@ -13,7 +13,7 @@ Zexx is a technology project inside [[ZEXX-MIND]].
 
 [[Python]]
 [[Artificial Intelligence]]
-[[FastAPI]]
+FastAPI
 [[Databases]]
 [[Automation]]
 [[Natural Language Processing]]
@@ -25,7 +25,7 @@ Zexx is a technology project inside [[ZEXX-MIND]].
 ## Related Projects
 
 [[ZEXX-MIND]]
-[[ZEXX Terminal]]
+[ZEXX Terminal](https://github.com/Vikasyadav12960/zexx-terminal)
 
 ## Research
 
@@ -35,6 +35,6 @@ Zexx is a technology project inside [[ZEXX-MIND]].
 
 ## Questions
 
-[[How do AI agents work?]]
-[[How should long-term memory work?]]
-[[How can knowledge graphs improve AI?]]
+- How do AI agents work?
+- How should long-term memory work?
+- How can knowledge graphs improve AI?
