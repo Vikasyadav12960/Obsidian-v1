@@ -1,4 +1,4 @@
-﻿---
+---
 type: concept
 domain: programming
 status: active
@@ -6,35 +6,6 @@ generated: true
 ---
 
 # Automation
-
-## Definition
-
-Automation is a knowledge concept within [[ZEXX-MIND]].
-
-## Why It Matters
-
-Understanding Automation provides connections to related concepts, technologies, applications, and research.
-
-## Prerequisites
-
-## Related Concepts
-
-## Applications
-
-## Technologies
-
-## Projects
-
-- [[Zexx]]
-- [[ZEXX-MIND]]
-
-## Books
-
-- [[Books]]
-
-## Questions
-
-- [[Questions]]
 
 ## Connections
 
@@ -48,15 +19,6 @@ Understanding Automation provides connections to related concepts, technologies,
 - [[Projects]]
 - [[Questions]]
 
-## Further Exploration
-
-[[Computer Science]]
-[[Programming]]
-[[Mathematics]]
-[[Artificial Intelligence]]
-[[Software Engineering]]
-
-
 ## Relationships
 
 - **uses** → [[Python]]
@@ -64,4 +26,3 @@ Understanding Automation provides connections to related concepts, technologies,
 - **uses** → [[AI Agents]]
 - **supports** → [[Software Engineering]]
 - **applied-in** → [[Zexx]]
-

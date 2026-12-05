@@ -1,4 +1,4 @@
-﻿---
+---
 type: concept
 domain: computer-science
 status: active
@@ -6,35 +6,6 @@ generated: true
 ---
 
 # Operating Systems
-
-## Definition
-
-Operating Systems is a knowledge concept within [[ZEXX-MIND]].
-
-## Why It Matters
-
-Understanding Operating Systems provides connections to related concepts, technologies, applications, and research.
-
-## Prerequisites
-
-## Related Concepts
-
-## Applications
-
-## Technologies
-
-## Projects
-
-- [[Zexx]]
-- [[ZEXX-MIND]]
-
-## Books
-
-- [[Books]]
-
-## Questions
-
-- [[Questions]]
 
 ## Connections
 
@@ -48,15 +19,6 @@ Understanding Operating Systems provides connections to related concepts, techno
 - [[Projects]]
 - [[Questions]]
 
-## Further Exploration
-
-[[Computer Science]]
-[[Programming]]
-[[Mathematics]]
-[[Artificial Intelligence]]
-[[Software Engineering]]
-
-
 ## Relationships
 
 - **manages** → [[Processes]]
@@ -66,4 +28,3 @@ Understanding Operating Systems provides connections to related concepts, techno
 - **implemented-by** → [[Linux]]
 - **uses** → [[Scheduling]]
 - **uses** → [[Virtual Memory]]
-

@@ -1,4 +1,4 @@
-﻿---
+---
 type: concept
 domain: programming
 status: active
@@ -6,35 +6,6 @@ generated: true
 ---
 
 # Python
-
-## Definition
-
-Python is a knowledge concept within [[ZEXX-MIND]].
-
-## Why It Matters
-
-Understanding Python provides connections to related concepts, technologies, applications, and research.
-
-## Prerequisites
-
-## Related Concepts
-
-## Applications
-
-## Technologies
-
-## Projects
-
-- [[Zexx]]
-- [[ZEXX-MIND]]
-
-## Books
-
-- [[Books]]
-
-## Questions
-
-- [[Questions]]
 
 ## Connections
 
@@ -48,15 +19,6 @@ Understanding Python provides connections to related concepts, technologies, app
 - [[Projects]]
 - [[Questions]]
 
-## Further Exploration
-
-[[Computer Science]]
-[[Programming]]
-[[Mathematics]]
-[[Artificial Intelligence]]
-[[Software Engineering]]
-
-
 ## Relationships
 
 - **used-for** → [[Automation]]
@@ -66,4 +28,3 @@ Understanding Python provides connections to related concepts, technologies, app
 - **used-for** → [[Software Engineering]]
 - **related-to** → [[Python Asyncio]]
 - **related-to** → [[Python Packaging]]
-

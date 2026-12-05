@@ -1,4 +1,4 @@
-﻿---
+---
 type: concept
 domain: databases
 status: active
@@ -6,35 +6,6 @@ generated: true
 ---
 
 # Indexing
-
-## Definition
-
-Indexing is a knowledge concept within [[ZEXX-MIND]].
-
-## Why It Matters
-
-Understanding Indexing provides connections to related concepts, technologies, applications, and research.
-
-## Prerequisites
-
-## Related Concepts
-
-## Applications
-
-## Technologies
-
-## Projects
-
-- [[Zexx]]
-- [[ZEXX-MIND]]
-
-## Books
-
-- [[Books]]
-
-## Questions
-
-- [[Questions]]
 
 ## Connections
 
@@ -48,12 +19,3 @@ Understanding Indexing provides connections to related concepts, technologies, a
 - [[Research]]
 - [[Projects]]
 - [[Questions]]
-
-## Further Exploration
-
-[[Computer Science]]
-[[Programming]]
-[[Mathematics]]
-[[Artificial Intelligence]]
-[[Software Engineering]]
-

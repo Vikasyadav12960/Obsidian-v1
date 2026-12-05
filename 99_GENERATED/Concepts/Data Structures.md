@@ -1,4 +1,4 @@
-﻿---
+---
 type: concept
 domain: programming
 status: active
@@ -6,35 +6,6 @@ generated: true
 ---
 
 # Data Structures
-
-## Definition
-
-Data Structures is a knowledge concept within [[ZEXX-MIND]].
-
-## Why It Matters
-
-Understanding Data Structures provides connections to related concepts, technologies, applications, and research.
-
-## Prerequisites
-
-## Related Concepts
-
-## Applications
-
-## Technologies
-
-## Projects
-
-- [[Zexx]]
-- [[ZEXX-MIND]]
-
-## Books
-
-- [[Books]]
-
-## Questions
-
-- [[Questions]]
 
 ## Connections
 
@@ -48,15 +19,6 @@ Understanding Data Structures provides connections to related concepts, technolo
 - [[Projects]]
 - [[Questions]]
 
-## Further Exploration
-
-[[Computer Science]]
-[[Programming]]
-[[Mathematics]]
-[[Artificial Intelligence]]
-[[Software Engineering]]
-
-
 ## Relationships
 
 - **used-by** → [[Algorithms]]
@@ -64,4 +26,3 @@ Understanding Data Structures provides connections to related concepts, technolo
 - **implemented-with** → [[C]]
 - **related-to** → [[Object-Oriented Programming]]
 - **applied-in** → [[Databases]]
-

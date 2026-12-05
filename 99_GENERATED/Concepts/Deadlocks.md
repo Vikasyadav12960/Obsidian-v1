@@ -1,4 +1,4 @@
-﻿---
+---
 type: concept
 domain: Operating Systems
 status: active
@@ -8,54 +8,4 @@ phase: 2
 
 # Deadlocks
 
-## Definition
-
-Deadlocks is a concept within [[Operating Systems]] and the wider [[ZEXX-MIND]] knowledge graph.
-
-## Knowledge Position
-
-**Parent Domain**
-
-[[Operating Systems]]
-
-## Prerequisites
-
-## Related Concepts
-
-## Applications
-
-## Technologies
-
-## Projects
-
-- [[Zexx]]
-- [[ZEXX-MIND]]
-
-## Research
-
-- [[Research]]
-- [[Papers]]
-
-## Questions
-
-- [[Questions]]
-- [[Research Questions]]
-
-## Cross-Domain Connections
-
-## Further Exploration
-
-[[Computer Science]]
-[[Programming]]
-[[Mathematics]]
-[[Artificial Intelligence]]
-[[Software Engineering]]
-[[Linux]]
-[[Networking]]
-[[Databases]]
-
----
-
-#concept
-#generated
-
+Subject: [[Operating Systems]]
