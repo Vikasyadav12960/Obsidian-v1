@@ -1,23 +1,12 @@
-﻿---
+---
 type: moc
 status: active
 ---
 
 # Systems MOC
 
-## Navigation
-
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-
-
-## Related
-
-[[]]
-[[]]
-[[]]
-[[]]
-[[]]
-[[Questions]]
+- [[Operating Systems]]
+- [[Distributed Systems]]
+- [[Networking MOC]]
+- [[Linux MOC]]
+- [[Questions]]

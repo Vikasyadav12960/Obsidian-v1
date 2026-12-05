@@ -1,23 +1,11 @@
-﻿---
+---
 type: moc
 status: active
 ---
 
 # Science MOC
 
-## Navigation
-
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-
-
-## Related
-
-[[]]
-[[]]
-[[]]
-[[]]
-[[]]
-[[Questions]]
+- [[Mathematics]]
+- [[Philosophy of Science]]
+- [[Machine Learning]]
+- [[Questions]]

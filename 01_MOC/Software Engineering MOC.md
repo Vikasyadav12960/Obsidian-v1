@@ -1,25 +1,18 @@
-﻿---
+---
 type: moc
 status: active
 ---
 
 # Software Engineering MOC
 
-## Navigation
-
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-
-
-## Related
-
-[[]]
-[[]]
-[[]]
-[[]]
-[[]]
-[[Questions]]
+- [[Agile]]
+- [[Debugging]]
+- [[Design Patterns]]
+- [[DevOps]]
+- [[Documentation]]
+- [[Integration Testing]]
+- [[Refactoring]]
+- [[Software Architecture]]
+- [[Testing]]
+- [[Unit Testing]]
+- [[Questions]]

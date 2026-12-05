@@ -1,25 +1,10 @@
-﻿---
+---
 type: moc
 status: active
 ---
 
 # Books MOC
 
-## Navigation
-
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-
-
-## Related
-
-[[]]
-[[]]
-[[]]
-[[]]
-[[]]
-[[Questions]]
+- [[Book Index]]
+- [[Book Template]]
+- [[Questions]]

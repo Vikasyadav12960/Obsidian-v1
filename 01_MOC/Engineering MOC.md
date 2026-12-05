@@ -1,23 +1,11 @@
-﻿---
+---
 type: moc
 status: active
 ---
 
 # Engineering MOC
 
-## Navigation
-
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-
-
-## Related
-
-[[]]
-[[]]
-[[]]
-[[]]
-[[]]
-[[Questions]]
+- [[Software Engineering MOC]]
+- [[Systems MOC]]
+- [[Project Engine]]
+- [[Questions]]

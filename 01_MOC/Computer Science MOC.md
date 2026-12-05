@@ -1,29 +1,16 @@
-﻿---
+---
 type: moc
 status: active
 ---
 
 # Computer Science MOC
 
-## Navigation
-
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-
-
-## Related
-
-[[]]
-[[]]
-[[]]
-[[]]
-[[]]
-[[Questions]]
+- [[Compilers]]
+- [[Computer Architecture]]
+- [[Computer Networks]]
+- [[Databases]]
+- [[Distributed Systems]]
+- [[Operating Systems]]
+- [[Algorithms]]
+- [[Data Structures]]
+- [[Questions]]
